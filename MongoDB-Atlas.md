@@ -1,0 +1,1 @@
+## Aquí encontrarás algunas anotaciones que pueden serte de utilidad a la hora de consultar la base de datos
