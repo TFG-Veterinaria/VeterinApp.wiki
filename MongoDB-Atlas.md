@@ -7,7 +7,7 @@ Una vez dentro y seleccionado el proyecto _VeterinApp_ en caso de ser necesario 
 
 Tendrás que seleccionar **Conectar** y te aparecerá un menú como el siguiente
 
-![](https://imgur.com/xmTgLoY)
+![](https://i.imgur.com/xmTgLoY.png)
 
 Donde tendrás que seleccionar **Conectar con MongoDB Compass**.
 Al darle al botón de copiar, podrás dirigirte a tu cliente de Compass y automáticamente te saldrá la opción de importar la configuración y conectarte al servidor remoto.
