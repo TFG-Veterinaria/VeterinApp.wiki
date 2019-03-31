@@ -3,7 +3,7 @@ Usamos [MongoDB Atlas](https://www.mongodb.com/cloud/atlas), un sistema gestor d
 Para entrar necesitarás estar registrado y tener acceso al Cluster.
 Una vez dentro y seleccionado el proyecto _VeterinApp_ en caso de ser necesario porque tengas varios proyectos a tu disposición, dirígete a la zona central de la página donde encontrarás estos botones
 
-![Botones centrales](https://imgur.com/8r0PcDi)
+![Botones centrales](https://i.imgur.com/8r0PcDi.png)
 
 Tendrás que seleccionar **Conectar** y te aparecerá un menú como el siguiente
 
