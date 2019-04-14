@@ -10,7 +10,7 @@ https://nodejs.org/en/download/
 https://git-scm.com/downloads
 
 4. Descargar repositorio
-git clone https://github.com/TFG-Veterinaria/TutorialElectronJavier.git
+git clone https://github.com/TFG-Veterinaria/VeterinApp.git
 
 5. Inicializar el proyecto
 npm init
