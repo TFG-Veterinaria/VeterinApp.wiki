@@ -1,0 +1,2 @@
+### Para crear un archivo .exe del proyecto:    
+[Crear .exe para windows con electron](https://stackoverflow.com/questions/31286924/how-to-deploy-an-electron-app-as-a-executable-or-installable-in-windows)
